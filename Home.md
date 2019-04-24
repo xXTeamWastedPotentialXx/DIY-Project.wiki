@@ -3,10 +3,15 @@ Welcome to the DIY-Project wiki!
 Team Wasted Potential
 
 The Team:
+
 Miranda Bessex
+
 Gehry Guest
+
 Annora Jones
+
 Jacob Marquardt
+
 Joseph Rushford
 
 Weekly Minutes:
