@@ -1,6 +1,7 @@
 Welcome to the DIY-Project wiki!
 
 Team Wasted Potential
+
 The Team:
 
 Weekly Minutes and Task Matrices:
