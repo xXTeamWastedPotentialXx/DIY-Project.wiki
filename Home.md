@@ -2,6 +2,8 @@ Welcome to the DIY-Project wiki!
 
 Team Wasted Potential
 
+Last Update:
+
 The Team:
 * Miranda Bessex
 * Gehry Guest
