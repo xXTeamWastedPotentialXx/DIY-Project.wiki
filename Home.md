@@ -9,4 +9,3 @@ Weekly Minutes and Task Matrices:
 Check-ins and Deliverables:
 
 Contact us:
-xxwastedpotantialxx@gmail.com
