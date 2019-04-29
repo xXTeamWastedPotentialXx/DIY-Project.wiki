@@ -22,4 +22,4 @@ Deliverables:
 https://drive.google.com/drive/u/3/folders/1fsFbLoGVdCEnzkUjZufEiX8WeMJj6JcY
 
 Contact us:
-xxwastedpotantialxx@gmail.com
+xxwastedpotentialxx@gmail.com
