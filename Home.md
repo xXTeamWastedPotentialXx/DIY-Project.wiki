@@ -21,5 +21,9 @@ https://drive.google.com/drive/u/3/folders/1SVB-xcTFb1tyF5FG8yudmYXWyFQSjlwK
 Deliverables:
 https://drive.google.com/drive/u/3/folders/1fsFbLoGVdCEnzkUjZufEiX8WeMJj6JcY
 
+UML Diagram:
+https://drive.google.com/file/d/1jE6P7oyrFpDbICfQytGMHZ__UWdhIiHT/view?usp=sharing
+
+
 Contact us:
 xxwastedpotentialxx@gmail.com
