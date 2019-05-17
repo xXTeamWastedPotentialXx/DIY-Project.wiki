@@ -22,7 +22,7 @@ Deliverables:
 https://drive.google.com/drive/u/3/folders/1fsFbLoGVdCEnzkUjZufEiX8WeMJj6JcY
 
 UML Diagram:
-https://drive.google.com/file/d/1jE6P7oyrFpDbICfQytGMHZ__UWdhIiHT/view?usp=sharing
+https://drive.google.com/drive/folders/1SpzWyZ97zsAa5HS9l-pBKTswwRg6N5QV
 
 
 Contact us:
